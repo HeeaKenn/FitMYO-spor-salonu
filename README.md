@@ -76,4 +76,4 @@ Puanlama kaynak kod incelemesine dayanmaktadır. Tarayıcı testleri henüz tama
 
 ### Özge - 28/28 Tamamlandı
 
-![Grid Garden](grid_garden_tamamlandi.png)
+![Grid Garden](images/grid_garden_tamamlandi.png)
