@@ -72,3 +72,8 @@ Puanlama kaynak kod incelemesine dayanmaktadır. Tarayıcı testleri henüz tama
 ### Proje Bağlantıları
 - [GitHub Deposu](https://github.com/yagmur096/FitMYO-spor-salonu)
 - [Canlı Web Sitesi](https://yagmur096.github.io/FitMYO-spor-salonu/)
+## Hafta 9 - Grid Garden
+
+### Özge - 28/28 Tamamlandı
+
+![Grid Garden](grid_garden_tamamlandi.png)
