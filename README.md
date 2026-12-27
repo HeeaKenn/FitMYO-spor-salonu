@@ -52,4 +52,23 @@ FitMYO spor salonu web sitesi için HTML, CSS ve JavaScript kullanarak modern, m
 Kötü istem 60 üzerinden 40 puan, iyi istem ise 60 üzerinden 55 puan almıştır. İyi istemin daha açık ve ayrıntılı olması sayesinde mobil uyumluluk, kullanıcı deneyimi ve form doğrulaması açısından daha başarılı sonuçlar elde edilmiştir.
 
 Puanlama kaynak kod incelemesine dayanmaktadır. Tarayıcı testleri henüz tamamlanmamıştır.
+## İçerik Yönetimi – Özge
 
+### Yapılan Çalışmalar
+- Ana sayfa içerikleri hazırlandı.
+- Sitenin beş bölümünün içerikleri kontrol edildi.
+- Başlıklar, açıklamalar ve menüler incelendi.
+- Mobil uyumluluk kontrolü yapıldı.
+- Temel erişilebilirlik kontrolleri gerçekleştirildi.
+- GitHub Pages yayın durumu kontrol edildi.
+
+### Kontrol Edilen Bölümler
+- Ana Sayfa
+- Ders Programı
+- Dersler
+- Hakkımızda
+- İletişim
+
+### Proje Bağlantıları
+- [GitHub Deposu](https://github.com/yagmur096/FitMYO-spor-salonu)
+- [Canlı Web Sitesi](https://yagmur096.github.io/FitMYO-spor-salonu/)
