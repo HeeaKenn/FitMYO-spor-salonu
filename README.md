@@ -77,3 +77,8 @@ Puanlama kaynak kod incelemesine dayanmaktadır. Tarayıcı testleri henüz tama
 ### Özge - 28/28 Tamamlandı
 
 ![Grid Garden](images/grid_garden_tamamlandi.png)
+## Figma Ana Sayfa ve Üye Paneli Tasarımı
+
+FitMYO projesinin ana sayfa ve üye paneli tasarımı Figma üzerinde hazırlanmıştır.
+
+[Figma Tasarımını Görüntüle](https://www.figma.com/design/8fq6REVWKpV6zCvEbMPeYr/FitMYO-%E2%80%93-Ana-Sayfa-ve-%C3%9Cye-Paneli?m=auto)
